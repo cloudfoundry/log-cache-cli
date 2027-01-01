@@ -45,8 +45,8 @@ github.com/grpc-ecosystem/grpc-gateway/v2/utilities
 github.com/jessevdk/go-flags
 # github.com/onsi/ginkgo v1.16.5
 ## explicit; go 1.16
-# github.com/onsi/ginkgo/v2 v2.41.0
-## explicit; go 1.26.7
+# github.com/onsi/ginkgo/v2 v2.41.1
+## explicit; go 1.26.0
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
 github.com/onsi/ginkgo/v2/formatter
@@ -73,8 +73,8 @@ github.com/onsi/ginkgo/v2/internal/reporters
 github.com/onsi/ginkgo/v2/internal/testingtproxy
 github.com/onsi/ginkgo/v2/reporters
 github.com/onsi/ginkgo/v2/types
-# github.com/onsi/gomega v1.47.6
-## explicit; go 1.26.7
+# github.com/onsi/gomega v1.47.7
+## explicit; go 1.26.0
 github.com/onsi/gomega
 github.com/onsi/gomega/format
 github.com/onsi/gomega/internal
